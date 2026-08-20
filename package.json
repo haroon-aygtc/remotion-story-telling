@@ -1,0 +1,26 @@
+{
+  "name": "remotion-story-telling",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Narrated slideshow videos with Ken Burns visuals and synced, word-highlighted captions, built with Remotion.",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render StoryTelling out/story-telling.mp4",
+    "still": "remotion still StoryTelling out/story-telling.png",
+    "upgrade": "remotion upgrade",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.513",
+    "@remotion/transitions": "4.0.513",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "remotion": "4.0.513",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "typescript": "^5.9.3"
+  }
+}
